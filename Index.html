@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Picnic 🌸</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Petale -->
+<div class="petals"></div>
+
+<!-- Plic invitație -->
+<section class="envelope-screen" id="envelopeScreen">
+
+    <div class="envelope" onclick="openInvitation()">
+
+        <div class="seal">
+            💕
+        </div>
+
+        <h2>
+            Ai primit o invitație specială...
+        </h2>
+
+        <p>
+            Apasă pentru a deschide 💌
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Site principal -->
+
+<main id="invitation" class="hidden">
+
+
+<section class="hero">
+
+    <h1>
+        🎂 Birthday Picnic
+    </h1>
+
+    <p>
+        Mi-ar face mare plăcere să sărbătorim împreună o zi specială. 🌸
+    </p>
+
+
+    <div class="details">
+
+        <div>
+            📅
+            <strong>
+                1 - 2 August
+            </strong>
+        </div>
+
+
+        <div>
+            📍
+            <strong>
+                Parcul din zona 300
+            </strong>
+        </div>
+
+    </div>
+
+
+    <button onclick="scrollToForm()">
+        💌 Răspunde la invitație
+    </button>
+
+
+</section>
+
+
+
+<section class="card" id="formSection">
+
+<h2>
+🌸 În ce zi poți veni?
+</h2>
+
+
+<div class="options">
+
+<label>
+<input type="checkbox" name="date">
+1 August
+</label>
+
+
+<label>
+<input type="checkbox" name="date">
+2 August
+</label>
+
+</div>
+
+</section>
+
+
+
+<section class="card">
+
+<h2>
+🍽️ Ce ai prefera să mănânci?
+</h2>
+
+
+<div class="options food">
+
+
+<label>
+<input type="checkbox">
+Focaccia
+</label>
+
+
+<label>
+<input type="checkbox">
+Avocado Toast
+</label>
+
+
+<label>
+<input type="checkbox">
+Muffins
+</label>
+
+
+<label>
+<input type="checkbox">
+Soft Potato Salad
+</label>
+
+
+<label>
+<input type="checkbox">
+Pancakes
+</label>
+
+
+<label>
+<input type="checkbox">
+Waffles
+</label>
+
+
+<label>
+<input id="pizzaCheck" type="checkbox" onchange="showPizza()">
+Pizza 🍕
+</label>
+
+
+</div>
+
+
+<div id="pizzaBox" class="hidden pizza">
+
+<h3>
+Ce pizza preferi?
+</h3>
+
+
+<label>
+<input type="radio" name="pizza">
+Margherita
+</label>
+
+
+<label>
+<input type="radio" name="pizza">
+Pepperoni
+</label>
+
+
+<label>
+<input type="radio" name="pizza">
+Quattro Formaggi
+</label>
+
+
+<label>
+<input type="radio" name="pizza">
+Prosciutto
+</label>
+
+
+<label>
+<input type="radio" name="pizza">
+Vegetariană
+</label>
+
+
+<input 
+type="text"
+placeholder="Alt tip de pizza..."
+>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="card">
+
+<h2>
+🥤 Ce ai prefera să bei?
+</h2>
+
+
+<div class="options">
+
+
+<label>
+<input type="checkbox">
+Limonadă 🍋
+</label>
+
+
+<label>
+<input type="checkbox">
+Fresh de portocale 🍊
+</label>
+
+
+<label>
+<input type="checkbox">
+Cola 🥤
+</label>
+
+
+<label>
+<input type="checkbox">
+Surpriză 🎁
+</label>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section class="card">
+
+<h2>
+💌 Mesaj pentru mine
+</h2>
+
+
+<textarea placeholder="Scrie-mi ceva frumos ❤️"></textarea>
+
+
+<button onclick="submitForm()">
+💕 Abia aștept!
+</button>
+
+
+</section>
+
+
+
+<section class="final-message hidden" id="finalMessage">
+
+<h1>
+🎉 Yaaay! 💗
+</h1>
+
+<p>
+Mulțumesc că vei fi alături de mine!<br>
+Abia aștept să ne vedem la picnic 🌸🎂
+</p>
+
+
+</section>
+
+
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
